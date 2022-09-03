@@ -1,7 +1,7 @@
 # Материалы по курсу "Базы данных"
 
 ## Лекции
-|[Лекция 1](Title test)|✅|
+|[Лекция 1](https://github.com/SweetBloody/bmstu_db/wiki/Lection-1)|✅|
 |-|-|
 |Лекция 2|⛔|
 |...|⛔|
