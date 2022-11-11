@@ -32,5 +32,5 @@
 ## Лабораторные работы
 |Лаба|Готовность|
 |---|---|
-|[Лаба 1-3](https://github.com/SweetBloody/bmstu_db/tree/main/lab_01)|✅|
+|[Лаба 1-3](https://github.com/SweetBloody/bmstu_db/tree/main/labs)|✅|
 |...|⛔|
